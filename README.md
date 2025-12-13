@@ -114,29 +114,3 @@ void showscoreboard(){
     }
     cout << "\n";
 }
-
-void input(){
-    if (_kbhit()){
-        switch (_getch()){
-            case 'w':
-                if (dir != 2) 
-                    dir = 1;
-                break;
-            case 's':
-                if (dir != 1) 
-                    dir = 2;
-                break;
-            case 'a':
-                if (dir != 4) 
-                    dir = 3;
-                break;
-            case 'd':
-                if (dir != 3) 
-                    dir = 4;
-                break;
-            case 'x':
-                game_over = true;
-                break;
-        }
-    }
-}
